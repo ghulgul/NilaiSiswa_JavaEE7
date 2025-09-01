@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <!-- Bootstrap CSS -->
+       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.css">
+        <script src="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.js"></script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .menu-container {
+            margin-top: 50px;
+        }
+        .menu {
+            padding: 20px;
+            background-color: #007bff;
+            color: #fff;
+            border-radius: 10px;
+            margin: 10px;
+            width: 200px;
+            transition: background-color 0.3s;
+            text-align: center;
+        }
+        .menu a{
+            color: #fff;
+        }
+        .modal-footer{
+            position: absolute;
+            bottom: 0;
+            width: 85%;
+        }
+        .mainmenu{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            height: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+<!--BAGIAN HEADER-->
+<div class="row container-fluid" style="background-color: greenyellow; height: 80px"></div>
+<!--BAGIAN MENU DASAR HITAM-->
+<div class="row rounded container-fluid bg-dark" style="height: 36px">
+<!--JUDUL FORMULIR KIRI-->
+<div class="col col-sm-6 float-left">
+<h4 style="color: #ffffff">Menu Utama</h4>
+</div>
+<!--ITEM MENU SEBELAH KANAN-->
+<div class="col float-1g-right">
+    <div class="dropdown dropright float-right" style="margin-right: 8px">
+        <div class="btn-group">
+       
+        </div>
+        <div class="btn-group">
+            <button type="button" class="btn btn-dark btn-sm" id="btnLogout" onclick="window.location.href='../index.html'">Logout</button>
+        </div>
+    </div>
+</div>
+</div>
+
+<!--JARAK ANTARA MENU ATAS DAN TABEL-->
+<div class="container-fluid" style="height: 10px"></div>
+<!--Menu-->
+<div class="mainmenu">
+    <div class="menu">
+         <a href="../NilaiGuru/nilai.html">Daftar Nilai</a>
+    </div>
+</div>
+       
+<div class="modal-footer bg-success">
+        </div>
+    </div>
+    <!-- Bootstrap JS (Optional) -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

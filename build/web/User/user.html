@@ -1,0 +1,117 @@
+<html>
+    <head>
+        <title>User</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--PLUGIN Bootstrap dan Jquery -->
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.css">
+        <script src="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.js"></script>
+        <script src="user.js??"></script>
+    </head>
+    
+<body>
+
+<div class="container">
+<!--BAGIAN HEADER-->
+<div class="row container-fluid" style="background-color: greenyellow; height: 80px"></div>
+<!--BAGIAN MENU DASAR HITAM-->
+<div class="row rounded container-fluid bg-dark" style="height: 36px">
+<!--JUDUL FORMULIR KIRI-->
+<div class="col col-sm-6 float-left">
+<h4 style="color: #ffffff">Data Daftar User</h4>
+</div>
+<!--ITEM MENU SEBELAH KANAN-->
+<div class="col float-1g-right">
+    <div class="dropdown dropright float-right" style="margin-right: 8px">
+        <div class="btn-group">
+            <a href="../Menu/menu.html" type="button" class="btn btn-dark btn-sm" id="btnKembali">Kembali ke Menu</a>
+        </div>
+        <div class="btn-group">
+            <a href="../index.html" type="button" class="btn btn-dark btn-sm" id="btnLogout" >Logout</a>
+        </div>
+    </div>
+</div>
+</div>
+
+<!--JARAK ANTARA MENU ATAS DAN TABEL-->
+<div class="container-fluid" style="height: 10px"></div>
+
+<!-- Bagian Container Untuk Tabel-->
+<div class="row container">
+    <div class="col float-none">
+        <table class="table table-success table-hover table-borderless" id="tabeluser">
+            <thead>
+            <th scope="col">Username</th>
+            <th scope="col">Password</th>
+            <th scope="col">Level</th>
+            <th class="float-right">
+                <a class='btn btn-outline-info btn-sm' id='btnAdd'>
+                    &nbsp;&nbsp;&nbsp; Tambah &nbsp;&nbsp;&nbsp;   
+                </a>
+            </th>
+            </thead>
+            <tbody></tbody>
+            <tfoot>
+            <th scope="col">Username</th>
+            <th scope="col">Password</th>
+            <th scope="col">Level</th>
+            <th></th>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+<!--FORM MODAL EDIT DAN TAMBAH -->
+<div class="modal" id="myModal">
+    <div class="modal-dialog container">
+        <div class="modal-content">
+            
+            <!--Modal Header -->
+            <div class="modal-header bg-success">
+                <font style="color: #ffffff">
+                <h4 class="modal-title" data-toggle="modal" id="titel1">TAMBAH DATA</h4>
+                <h4 class="modal-title" data-toggle="modal" id="titel2">EDIT DATA</h4>
+                </font>
+            </div>
+            
+            <!--Modal Body -->
+            <div class="modal-body modal-lg">
+                <div class="container-fluid">
+                    
+                    <div class="form-group row">
+                          <label for="username" class="col-sm-4 col-form-label">Username</label>
+                          <div class="col-sm-5">
+                              <input type="text" class="form-control" id="username" placeholder="Username">                        
+                          </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="password" class="col-sm-4 col-form-label">Password</label>
+                        <div class="col-sm-5">
+                            <input type="text" class="form-control" id="password" placeholder="Password">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label for="level" class="col-sm-4 col-form-label">Level</label>
+                        <div class="col-sm-5">
+                            <select id="level">
+                                <option value="Admin">Admin</option>
+                                <option value="Siswa">Siswa</option>
+                                <option value="Guru">Guru</option>
+                            </select>
+                        </div>
+                    </div>
+            </div>
+        </div>
+        <!-- Modal Footer -->
+        <div class="modal-footer bg-success">
+            <button type="button" class="btn btn-dark" id="btnSave">Simpan</button>
+            <button type="button" class="btn btn-danger" id="btnCancel">Batal</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

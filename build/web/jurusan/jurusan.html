@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+
+<head>
+
+<title>Siswa</title>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PLUGIN Bootstrap dan JQuery -->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.css">
+
+<script src="https://cdn.datatables.net/v/dt/dt-1.10.21/datatables.min.js"></script>
+
+<!-- Aktifkan file siswa.js -->
+<script type="text/javascript" src="jurusan.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- BAGIAN HEADER -->
+    <div class="row container-fluid" style="background-color: orange; height: 80px"></div>
+
+    <!-- BAGIAN MENU DASAR HITAM -->
+    <div class="row rounded container-fluid bg-dark" style="height: 36px">
+
+        <!-- JUDUL FORMULIR KIRI -->
+        <div class="col col-sm-6 float-left">
+            <h4 style="color: #ffffff">Data Siswa</h4>
+        </div>
+
+        <!-- ITEM MENU SEBELAH KANAN -->
+        <div class="col float-lg-right">
+            <div class="dropdown dropright float-right" style="margin-right: 0%">
+                <div class='btn-group'>
+                    <a href="../Menu/menu.html" type="button" class="btn btn-dark btn-am" id="btnKembali">Kembali ke Menu</a>
+                </div>
+                <div class="btn-group">
+                    <a href="../index.html" type="button" class="btn btn-dark btn-am" id="btnLogout">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid" style="height: 10px"></div>
+
+    <!-- BAGIAN CONTAINER UNTUK TABEL -->
+    <div class="row container">
+        <div class="col float-none">
+            <table class="table table-success table-hover table-borderless" id="tabeljurusan">
+                <thead>
+                    <th scope="col">Kode Jurusan</th>
+                    <th scope="col">Nama Jurusan</th>
+                    <th class="float-right" style="width: 100px">
+                        <a class="btn btn-outline-info btn-am" id="btnAdd">Tambah</a>
+                    </th>
+                </thead>
+                <tbody></tbody>
+                <tfoot>
+                    <th scope="col">Kode Jurusan</th>
+                    <th scope="col">Nama Jurusan</th>
+                    <th></th>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+    <!-- MEMBUAT FORM MODAL UNTUK EDIT DAN TAMBAH DATA -->
+    <div class="modal" id="myModal">
+        <div class="modal-dialog container">
+            <div class="modal-content">
+
+                <!-- MODAL HEADER -->
+                <div class="modal-header bg-success">
+                    <font style="color: #fff">
+                        <h4 class="modal-title" data-toggle="modal" id='titell'>TAMBAH DATA</h4>
+                        <h4 class="modal-title" data-toggle='modal' id="titel2">EDIT DATA</h4>
+                    </font>
+                </div>
+
+                <!-- MODAL BODY -->
+                <div class="modal-body modal-lg">
+                    <div class="container-fluid">
+                        <div class="form-group row">
+                            <label for="nis" class="col-sm-4 col-form-label">Kode Jurusan</label>
+                            <div class="col-sm-5">
+                                <input type="text" class="form-control" id="kode" placeholder="Kode Jurusan">
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <label for="nama" class="col-sm-4 col-form-label">Nama Jurusan</label>
+                            <div class="col-sm-8">
+                                <input type="text" class="form-control" id="nama" placeholder="Nama Jurusan">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODAL FOOTER -->
+                <div class="modal-footer bg-success">
+                    <button type="button" class="btn btn-dark" id="btnSave">Simpan</button>
+                    <button type="button" class="btn btn-danger" id='btnCancel'>Batal</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
